@@ -61,4 +61,7 @@ class Cliente : Persona{
 		cout<<"Telefono:"<<telefono<<endl;
 		cout<<"Fecha Nacimiento:"<<fecha_nacimiento<<endl;
 	}
+	void crear (){
+		cout<<"se crearon los registros"<<endl;
+	}
 };
